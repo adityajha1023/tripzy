@@ -6,7 +6,7 @@ function Footer() {
     const navigate = useNavigate()
 
     return (
-        <footer className="bg-gray-900 text-gray-300 mt-20">
+        <footer id='footer' className="bg-gray-900 text-gray-300 mt-20">
             <div className="max-w-full">
                 {/* Main Footer Content */}
                 <div className="px-36 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
@@ -75,7 +75,7 @@ function Footer() {
                 {/* Bottom Footer */}
                 <div className="px-36 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
                     <p className="text-sm text-gray-500">
-                        © 2024 Tripzy. All rights reserved. Made with ❤️ by Aditya Kumar Jha.
+                        © 2024 Tripzy. All rights reserved. Made with Love by Aditya Kumar Jha.
                     </p>
 
                     {/* Social Icons */}

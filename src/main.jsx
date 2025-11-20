@@ -8,6 +8,7 @@ import Layout from './Layout.jsx'
 import Home from './routes/Home.jsx'
 import Package from './routes/Package.jsx'
 import About from './routes/About.jsx'
+import Footer from './components/Footer.jsx';
 
 const router = createBrowserRouter ([
   {
