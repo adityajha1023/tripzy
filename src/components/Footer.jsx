@@ -6,21 +6,21 @@ function Footer() {
     const navigate = useNavigate()
 
     return (
-        <footer id='footer' className="bg-gray-900 text-gray-300 mt-20">
-            <div className="max-w-full">
+        <footer id='footer' className="bg-zinc-950 text-gray-300 mt-20">
+            <div className="max-w-7xl mx-auto w-full px-6 md:px-36">
                 {/* Main Footer Content */}
-                <div className="px-36 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div className="py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
                     {/* Brand Section */}
                     <div>
-                        <h3 className="text-2xl font-bold text-white mb-3">Tripzy</h3>
-                        <p className="text-sm text-gray-400">
+                        <h3 className="text-xl md:text-2xl font-bold text-white mb-3">Tripzy</h3>
+                        <p className="text-sm md:text-sm text-gray-400">
                             Your ultimate travel companion for discovering unforgettable journeys across India.
                         </p>
                     </div>
 
                     {/* Quick Links */}
                     <div>
-                        <h4 className="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                        <h4 className="text-base md:text-lg font-semibold text-white mb-4">Quick Links</h4>
                         <ul className="space-y-2">
                             <li>
                                 <button onClick={() => navigate('/')} className="text-sm hover:text-blue-400 transition-colors duration-200">
@@ -47,7 +47,7 @@ function Footer() {
 
                     {/* Contact Info */}
                     <div>
-                        <h4 className="text-lg font-semibold text-white mb-4">Get in Touch</h4>
+                        <h4 className="text-base md:text-lg font-semibold text-white mb-4">Get in Touch</h4>
                         <ul className="space-y-3">
                             <li className="flex items-center gap-2 text-sm">
                                 <Mail size={16} className="text-blue-400" />
@@ -70,12 +70,12 @@ function Footer() {
                 </div>
 
                 {/* Divider */}
-                <div className="border-t border-gray-800 px-36"></div>
+                <div className="border-t border-gray-800"></div>
 
                 {/* Bottom Footer */}
-                <div className="px-36 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+                <div className="py-6 flex flex-col md:flex-row justify-between items-center gap-4">
                     <p className="text-sm text-gray-500">
-                        © 2024 Tripzy. All rights reserved. Made with Love by Aditya Kumar Jha.
+                        © 2025 Tripzy. All rights reserved. Made with Love by Aditya Kumar Jha.
                     </p>
 
                     {/* Social Icons */}
